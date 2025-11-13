@@ -1,0 +1,9 @@
+.btn-warning {
+  background-color: #ffc107 !important;
+  border-color: #ffc107 !important;
+  color: #000 !important;
+  font-weight: bold;
+}
+.table td, .table th {
+  font-size: 0.95rem;
+}
